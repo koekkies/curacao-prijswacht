@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-11-30T18:22:23+00:00",
+ "scanned_at": "2026-11-30T19:22:21+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -11,7 +11,7 @@
   "adults": 2,
   "children": 3
  },
- "count": 19,
+ "count": 18,
  "flights": [
   {
    "type": "one_way",
@@ -37,7 +37,7 @@
   {
    "type": "one_way",
    "price": 406,
-   "price_exact": 405.67,
+   "price_exact": 405.66999999999996,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -56,7 +56,7 @@
   {
    "type": "one_way",
    "price": 440,
-   "price_total": 2199,
+   "price_total": 2198,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -90,8 +90,8 @@
   },
   {
    "type": "one_way",
-   "price": 620,
-   "price_total": 3099,
+   "price": 619,
+   "price_total": 3097,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -141,8 +141,8 @@
   },
   {
    "type": "one_way",
-   "price": 720,
-   "price_total": 3599,
+   "price": 719,
+   "price_total": 3597,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -329,22 +329,6 @@
    "duration": "20u 40m",
    "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
-   "price": 5142,
-   "price_total": 25708,
-   "pax": 5,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "Avianca, British Airways",
-   "direct": false,
-   "stops": 2,
-   "dep_time": "18:20",
-   "arr_time": "22:00",
-   "duration": "22u 40m",
-   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
   }
  ],
  "tui_per_day": {
@@ -364,7 +348,7 @@
  },
  "klm_per_day": {},
  "log": [
-  "2026-12-31 : 12 vluchten",
+  "2026-12-31 : 11 vluchten",
   "TUI 2026-12-31: 3 vluchten",
   "Corendon.com curacao→amsterdam rond 2026-12-31: 4 vlucht(en)",
   "KLM 2026-12-31: 0 vluchten (geen antwoord van KLM)"
