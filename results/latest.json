@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-11-30T19:33:42+00:00",
+ "scanned_at": "2026-11-30T20:35:04+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -37,7 +37,7 @@
   {
    "type": "one_way",
    "price": 406,
-   "price_exact": 405.66999999999996,
+   "price_exact": 405.67,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -107,7 +107,7 @@
   {
    "type": "one_way",
    "price": 641,
-   "price_total": 3206,
+   "price_total": 3207,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -158,7 +158,7 @@
   {
    "type": "one_way",
    "price": 764,
-   "price_total": 3821,
+   "price_total": 3822,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -187,7 +187,28 @@
    "duration": "",
    "flight_no": "",
    "seats_left": null,
-   "availability": "beperkt aantal stoelen",
+   "availability": "laatste stoelen",
+   "pax": 5,
+   "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
+   "source": "Corendon.com"
+  },
+  {
+   "type": "one_way",
+   "price": 983,
+   "price_exact": 983.0,
+   "sold_out": false,
+   "out": "2027-01-03",
+   "ret": null,
+   "airline": "Corendon (corendon.com)",
+   "direct": true,
+   "stops": 0,
+   "via": "",
+   "dep_time": "21:45",
+   "arr_time": "12:30",
+   "duration": "",
+   "flight_no": "",
+   "seats_left": null,
+   "availability": "",
    "pax": 5,
    "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
    "source": "Corendon.com"
@@ -232,7 +253,7 @@
   {
    "type": "one_way",
    "price": 1105,
-   "price_total": 5526,
+   "price_total": 5527,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -264,7 +285,7 @@
   {
    "type": "one_way",
    "price": 1392,
-   "price_total": 6961,
+   "price_total": 6962,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -276,27 +297,6 @@
    "duration": "20u 15m",
    "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
-   "price": 1582,
-   "price_exact": 1582.0,
-   "sold_out": false,
-   "out": "2027-01-03",
-   "ret": null,
-   "airline": "Corendon (corendon.com)",
-   "direct": true,
-   "stops": 0,
-   "via": "",
-   "dep_time": "21:45",
-   "arr_time": "12:30",
-   "duration": "",
-   "flight_no": "",
-   "seats_left": null,
-   "availability": "",
-   "pax": 5,
-   "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
-   "source": "Corendon.com"
   },
   {
    "type": "one_way",
@@ -337,13 +337,13 @@
   "2026-12-30": 460,
   "2026-12-31": 440,
   "2027-01-01": 970,
-  "2027-01-02": 957,
-  "2027-01-03": 861
+  "2027-01-02": 1100,
+  "2027-01-03": 957
  },
  "corendon_per_day": {
   "2026-12-30": 403,
   "2027-01-01": 1028,
-  "2027-01-03": 1582,
+  "2027-01-03": 983,
   "2027-01-05": 818
  },
  "klm_per_day": {},
