@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-01T16:16:50+00:00",
+ "scanned_at": "2026-12-01T16:27:56+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -15,7 +15,7 @@
   {
    "type": "round_trip",
    "price": 796,
-   "price_total": 3980,
+   "price_total": 3978,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -31,7 +31,7 @@
   {
    "type": "round_trip",
    "price": 796,
-   "price_total": 3980,
+   "price_total": 3978,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -47,7 +47,7 @@
   {
    "type": "round_trip",
    "price": 910,
-   "price_total": 4550,
+   "price_total": 4549,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -62,8 +62,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1288,
-   "price_total": 6439,
+   "price": 1287,
+   "price_total": 6436,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -78,8 +78,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1403,
-   "price_total": 7016,
+   "price": 1402,
+   "price_total": 7012,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -94,8 +94,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1783,
-   "price_total": 8914,
+   "price": 1782,
+   "price_total": 8910,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -110,19 +110,12 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-14": 210,
-  "2026-12-15": 210,
-  "2026-12-16": 183,
-  "2026-12-17": 250,
-  "2026-12-19": 322,
-  "2026-12-20": 215,
-  "2026-12-21": 210,
   "2026-12-28": 580,
   "2026-12-29": 539,
   "2026-12-30": 580,
   "2026-12-31": 520,
   "2027-01-01": 390,
-  "2027-01-03": 530
+  "2027-01-03": 461
  },
  "corendon_per_day": {
   "2026-12-16": 433,
@@ -133,16 +126,14 @@
  "klm_per_day": {},
  "log": [
   "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 0 vluchten",
-  "[2026-12-17 → 2026-12-31] TUI 2026-12-17 → 2026-12-31: 5 vluchten",
+  "[2026-12-17 → 2026-12-31] TUI 2026-12-17 → 2026-12-31: 0 vluchten",
   "[2026-12-17 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-17: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] KLM 2026-12-17 → 2026-12-31: 0 vluchten (geen antwoord van KLM)",
-  "[2026-12-17 → 2026-12-31] 5 vlucht(en) zonder retour weggelaten",
   "[2026-12-18 → 2026-12-31] 2026-12-18 → 2026-12-31: 6 vluchten",
-  "[2026-12-18 → 2026-12-31] TUI 2026-12-18 → 2026-12-31: 3 vluchten",
+  "[2026-12-18 → 2026-12-31] TUI 2026-12-18 → 2026-12-31: 0 vluchten",
   "[2026-12-18 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-18: 4 vlucht(en)",
   "[2026-12-18 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
-  "[2026-12-18 → 2026-12-31] KLM 2026-12-18 → 2026-12-31: 0 vluchten (geen antwoord van KLM)",
-  "[2026-12-18 → 2026-12-31] 3 vlucht(en) zonder retour weggelaten"
+  "[2026-12-18 → 2026-12-31] KLM 2026-12-18 → 2026-12-31: 0 vluchten (geen antwoord van KLM)"
  ]
 }
