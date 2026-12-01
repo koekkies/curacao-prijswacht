@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-01T12:08:43+00:00",
+ "scanned_at": "2026-12-01T12:19:35+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -10,7 +10,7 @@
   "flex": 0,
   "pax": 5
  },
- "count": 3,
+ "count": 4,
  "flights": [
   {
    "type": "round_trip",
@@ -59,20 +59,36 @@
    "duration": "9u 50m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
+  },
+  {
+   "type": "round_trip",
+   "price": 910,
+   "price_total": 4550,
+   "pax": 5,
+   "out": "2026-12-18",
+   "ret": "2026-12-31",
+   "airline": "TUI fly Netherlands",
+   "direct": false,
+   "stops": 1,
+   "dep_time": "18:20",
+   "arr_time": "11:05",
+   "duration": "11u 45m",
+   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-18+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
   }
  ],
  "tui_per_day": {
   "2026-12-14": 210,
-  "2026-12-15": 183,
-  "2026-12-16": 210,
-  "2026-12-17": 250,
+  "2026-12-15": 210,
+  "2026-12-16": 183,
+  "2026-12-17": 217,
   "2026-12-19": 370,
-  "2026-12-20": 187,
+  "2026-12-20": 215,
   "2026-12-21": 210,
-  "2026-12-28": 505,
+  "2026-12-28": 580,
   "2026-12-29": 560,
   "2026-12-30": 580,
-  "2026-12-31": 452,
+  "2026-12-31": 470,
   "2027-01-01": 390,
   "2027-01-03": 530
  },
@@ -90,7 +106,7 @@
   "[2026-12-17 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] KLM 2026-12-17 → 2026-12-31: 0 vluchten (geen antwoord van KLM)",
   "[2026-12-17 → 2026-12-31] 5 vlucht(en) zonder retour weggelaten",
-  "[2026-12-18 → 2026-12-31] 2026-12-18 → 2026-12-31: 0 vluchten",
+  "[2026-12-18 → 2026-12-31] 2026-12-18 → 2026-12-31: 1 vluchten",
   "[2026-12-18 → 2026-12-31] TUI 2026-12-18 → 2026-12-31: 3 vluchten",
   "[2026-12-18 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-18: 4 vlucht(en)",
   "[2026-12-18 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
