@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-02T20:17:30+00:00",
+ "scanned_at": "2026-12-02T21:17:43+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -27,7 +27,7 @@
    "arr_time": "11:25",
    "duration": "9u 50m",
    "flight_no": "OR372",
-   "seats_left": 7,
+   "seats_left": 10,
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
@@ -216,7 +216,7 @@
   {
    "type": "one_way",
    "price": 853,
-   "price_total": 4265,
+   "price_total": 4264,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -252,8 +252,8 @@
   },
   {
    "type": "one_way",
-   "price": 1063,
-   "price_total": 5316,
+   "price": 1150,
+   "price_total": 5752,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -268,8 +268,8 @@
   },
   {
    "type": "one_way",
-   "price": 1247,
-   "price_total": 6233,
+   "price": 1246,
+   "price_total": 6232,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -285,7 +285,7 @@
   {
    "type": "one_way",
    "price": 1398,
-   "price_total": 6990,
+   "price_total": 6989,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -301,7 +301,7 @@
   {
    "type": "one_way",
    "price": 1986,
-   "price_total": 9932,
+   "price_total": 9931,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -317,7 +317,7 @@
   {
    "type": "one_way",
    "price": 1988,
-   "price_total": 9940,
+   "price_total": 9938,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,13 +332,13 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
-  "2026-12-29": 339,
-  "2026-12-30": 400,
+  "2026-12-28": 304,
+  "2026-12-29": 390,
+  "2026-12-30": 460,
   "2026-12-31": 390,
   "2027-01-01": 920,
   "2027-01-02": 1100,
-  "2027-01-03": 913
+  "2027-01-03": 853
  },
  "corendon_per_day": {
   "2026-12-30": 433,
