@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-03T00:34:44+00:00",
+ "scanned_at": "2026-12-03T01:49:23+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -14,8 +14,8 @@
  "flights": [
   {
    "type": "round_trip",
-   "price": 747,
-   "price_total": 3735,
+   "price": 748,
+   "price_total": 3739,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -30,8 +30,8 @@
   },
   {
    "type": "round_trip",
-   "price": 747,
-   "price_total": 3735,
+   "price": 748,
+   "price_total": 3739,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -46,8 +46,8 @@
   },
   {
    "type": "round_trip",
-   "price": 747,
-   "price_total": 3735,
+   "price": 748,
+   "price_total": 3739,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -62,8 +62,8 @@
   },
   {
    "type": "round_trip",
-   "price": 747,
-   "price_total": 3735,
+   "price": 748,
+   "price_total": 3739,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -78,22 +78,6 @@
   },
   {
    "type": "round_trip",
-   "price": 770,
-   "price_total": 3850,
-   "pax": 5,
-   "out": "2026-12-17",
-   "ret": "2026-12-31",
-   "airline": "TUI fly Netherlands",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "16:40",
-   "arr_time": "07:30",
-   "duration": "9u 50m",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
    "price": 775,
    "price_total": 3875,
    "pax": 5,
@@ -104,6 +88,22 @@
    "stops": 0,
    "dep_time": "17:50",
    "arr_time": "08:40",
+   "duration": "9u 50m",
+   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
+  {
+   "type": "round_trip",
+   "price": 780,
+   "price_total": 3900,
+   "pax": 5,
+   "out": "2026-12-17",
+   "ret": "2026-12-31",
+   "airline": "TUI fly Netherlands",
+   "direct": true,
+   "stops": 0,
+   "dep_time": "16:40",
+   "arr_time": "07:30",
    "duration": "9u 50m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
@@ -126,8 +126,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1015,
-   "price_total": 5073,
+   "price": 1016,
+   "price_total": 5080,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -142,8 +142,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1239,
-   "price_total": 6197,
+   "price": 1241,
+   "price_total": 6205,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -158,8 +158,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1574,
-   "price_total": 7871,
+   "price": 1576,
+   "price_total": 7882,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1743,
-   "price_total": 8717,
+   "price": 1746,
+   "price_total": 8729,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -190,8 +190,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1894,
-   "price_total": 9470,
+   "price": 1897,
+   "price_total": 9483,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -206,8 +206,8 @@
   },
   {
    "type": "round_trip",
-   "price": 6683,
-   "price_total": 33415,
+   "price": 6692,
+   "price_total": 33459,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -225,16 +225,16 @@
   "2026-12-14": 210,
   "2026-12-15": 210,
   "2026-12-16": 183,
-  "2026-12-17": 222,
+  "2026-12-17": 255,
   "2026-12-19": 370,
-  "2026-12-20": 204,
+  "2026-12-20": 209,
   "2026-12-21": 210,
   "2026-12-28": 600,
-  "2026-12-29": 470,
+  "2026-12-29": 383,
   "2026-12-30": 580,
-  "2026-12-31": 520,
-  "2027-01-01": 390,
-  "2027-01-03": 487
+  "2026-12-31": 470,
+  "2027-01-01": 339,
+  "2027-01-03": 461
  },
  "corendon_per_day": {
   "2026-12-16": 433,
