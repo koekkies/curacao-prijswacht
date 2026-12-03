@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-03T18:29:34+00:00",
+ "scanned_at": "2026-12-03T19:31:50+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -14,8 +14,8 @@
  "flights": [
   {
    "type": "round_trip",
-   "price": 799,
-   "price_total": 3994,
+   "price": 798,
+   "price_total": 3991,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -30,8 +30,8 @@
   },
   {
    "type": "round_trip",
-   "price": 799,
-   "price_total": 3994,
+   "price": 798,
+   "price_total": 3991,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -46,8 +46,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1293,
-   "price_total": 6464,
+   "price": 1292,
+   "price_total": 6459,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -62,8 +62,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1668,
-   "price_total": 8340,
+   "price": 1667,
+   "price_total": 8333,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -78,34 +78,34 @@
   },
   {
    "type": "round_trip",
-   "price": 1728,
-   "price_total": 8638,
+   "price": 3779,
+   "price_total": 18895,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
-   "airline": "COPA, Iberia",
+   "airline": "American, British Airways",
    "direct": false,
    "stops": 2,
-   "dep_time": "13:17",
-   "arr_time": "22:15",
-   "duration": "27u 58m",
+   "dep_time": "17:42",
+   "arr_time": "16:35",
+   "duration": "17u 53m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-18+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
   }
  ],
  "tui_per_day": {
   "2026-12-14": 210,
-  "2026-12-15": 183,
+  "2026-12-15": 210,
   "2026-12-16": 183,
   "2026-12-17": 222,
-  "2026-12-19": 370,
+  "2026-12-19": 235,
   "2026-12-20": 240,
-  "2026-12-21": 183,
+  "2026-12-21": 210,
   "2026-12-28": 522,
   "2026-12-29": 480,
   "2026-12-30": 580,
-  "2026-12-31": 520,
-  "2027-01-01": 390,
+  "2026-12-31": 452,
+  "2027-01-01": 339,
   "2027-01-03": 530
  },
  "corendon_per_day": {
