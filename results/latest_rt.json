@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-04T06:49:16+00:00",
+ "scanned_at": "2026-12-04T06:57:27+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -42,6 +42,22 @@
    "arr_time": "08:00",
    "duration": "9u 10m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
+  {
+   "type": "round_trip",
+   "price": 725,
+   "price_total": 3627,
+   "pax": 5,
+   "out": "2026-12-18",
+   "ret": "2026-12-31",
+   "airline": "KLM",
+   "direct": true,
+   "stops": 0,
+   "dep_time": "16:45",
+   "arr_time": "06:55",
+   "duration": "9u 10m",
+   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-18+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
   },
   {
@@ -106,22 +122,6 @@
    "arr_time": "12:40",
    "duration": "9u 50m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
-   "price": 897,
-   "price_total": 4483,
-   "pax": 5,
-   "out": "2026-12-18",
-   "ret": "2026-12-31",
-   "airline": "KLM",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "16:45",
-   "arr_time": "06:55",
-   "duration": "9u 10m",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-18+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
   },
   {
@@ -191,15 +191,15 @@
  ],
  "tui_per_day": {
   "2026-12-14": 210,
-  "2026-12-15": 183,
-  "2026-12-16": 183,
+  "2026-12-15": 210,
+  "2026-12-16": 210,
   "2026-12-17": 210,
-  "2026-12-19": 187,
+  "2026-12-19": 215,
   "2026-12-20": 240,
-  "2026-12-21": 210,
+  "2026-12-21": 183,
   "2026-12-28": 600,
   "2026-12-29": 580,
-  "2026-12-30": 505,
+  "2026-12-30": 580,
   "2026-12-31": 452,
   "2027-01-01": 339,
   "2027-01-03": 487
