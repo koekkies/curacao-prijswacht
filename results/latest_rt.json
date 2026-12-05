@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-05T02:37:19+00:00",
+ "scanned_at": "2026-12-05T03:35:34+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -10,40 +10,8 @@
   "flex": 0,
   "pax": 5
  },
- "count": 13,
+ "count": 9,
  "flights": [
-  {
-   "type": "round_trip",
-   "price": 730,
-   "price_total": 3650,
-   "pax": 5,
-   "out": "2026-12-17",
-   "ret": "2026-12-31",
-   "airline": "TUI fly Netherlands",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "17:50",
-   "arr_time": "08:40",
-   "duration": "9u 50m",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
-   "price": 785,
-   "price_total": 3925,
-   "pax": 5,
-   "out": "2026-12-17",
-   "ret": "2026-12-31",
-   "airline": "TUI fly Netherlands",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "16:40",
-   "arr_time": "07:30",
-   "duration": "9u 50m",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
   {
    "type": "round_trip",
    "price": 793,
@@ -57,22 +25,6 @@
    "dep_time": "20:50",
    "arr_time": "10:50",
    "duration": "9u",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
-   "price": 793,
-   "price_total": 3964,
-   "pax": 5,
-   "out": "2026-12-17",
-   "ret": "2026-12-31",
-   "airline": "KLM",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "17:50",
-   "arr_time": "08:00",
-   "duration": "9u 10m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
   },
@@ -106,22 +58,6 @@
    "arr_time": "10:00",
    "duration": "9u 5m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-18+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
-   "price": 880,
-   "price_total": 4400,
-   "pax": 5,
-   "out": "2026-12-17",
-   "ret": "2026-12-31",
-   "airline": "TUI fly Netherlands",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "21:50",
-   "arr_time": "12:40",
-   "duration": "9u 50m",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
   },
   {
@@ -222,17 +158,17 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-14": 210,
+  "2026-12-14": 183,
   "2026-12-15": 210,
-  "2026-12-16": 210,
-  "2026-12-17": 210,
-  "2026-12-19": 187,
+  "2026-12-16": 183,
+  "2026-12-17": 183,
+  "2026-12-19": 215,
   "2026-12-20": 235,
-  "2026-12-21": 210,
+  "2026-12-21": 183,
   "2026-12-28": 600,
-  "2026-12-29": 565,
-  "2026-12-30": 461,
-  "2026-12-31": 520,
+  "2026-12-29": 600,
+  "2026-12-30": 530,
+  "2026-12-31": 470,
   "2027-01-03": 461
  },
  "corendon_per_day": {
@@ -243,17 +179,17 @@
  },
  "klm_per_day": {},
  "log": [
-  "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 9 vluchten",
-  "[2026-12-17 → 2026-12-31] TUI 2026-12-17 → 2026-12-31: 5 vluchten",
+  "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 5 vluchten",
+  "[2026-12-17 → 2026-12-31] TUI 2026-12-17 → 2026-12-31: 4 vluchten",
   "[2026-12-17 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-17: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] KLM 2026-12-17 → 2026-12-31: 0 vluchten (geen antwoord van KLM)",
-  "[2026-12-17 → 2026-12-31] 5 vlucht(en) zonder retour weggelaten",
+  "[2026-12-17 → 2026-12-31] 4 vlucht(en) zonder retour weggelaten",
   "[2026-12-18 → 2026-12-31] 2026-12-18 → 2026-12-31: 4 vluchten",
-  "[2026-12-18 → 2026-12-31] TUI 2026-12-18 → 2026-12-31: 3 vluchten",
+  "[2026-12-18 → 2026-12-31] TUI 2026-12-18 → 2026-12-31: 2 vluchten",
   "[2026-12-18 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-18: 4 vlucht(en)",
   "[2026-12-18 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
   "[2026-12-18 → 2026-12-31] KLM 2026-12-18 → 2026-12-31: 0 vluchten (geen antwoord van KLM)",
-  "[2026-12-18 → 2026-12-31] 3 vlucht(en) zonder retour weggelaten"
+  "[2026-12-18 → 2026-12-31] 2 vlucht(en) zonder retour weggelaten"
  ]
 }
