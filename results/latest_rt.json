@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-08T02:20:42+00:00",
+ "scanned_at": "2026-12-08T02:29:34+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -14,8 +14,8 @@
  "flights": [
   {
    "type": "round_trip",
-   "price": 788,
-   "price_total": 3941,
+   "price": 789,
+   "price_total": 3943,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -30,8 +30,8 @@
   },
   {
    "type": "round_trip",
-   "price": 788,
-   "price_total": 3941,
+   "price": 789,
+   "price_total": 3943,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -46,8 +46,8 @@
   },
   {
    "type": "round_trip",
-   "price": 788,
-   "price_total": 3941,
+   "price": 789,
+   "price_total": 3943,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -63,7 +63,7 @@
   {
    "type": "round_trip",
    "price": 790,
-   "price_total": 3950,
+   "price_total": 3951,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -78,8 +78,8 @@
   },
   {
    "type": "round_trip",
-   "price": 805,
-   "price_total": 4025,
+   "price": 806,
+   "price_total": 4028,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -94,8 +94,8 @@
   },
   {
    "type": "round_trip",
-   "price": 860,
-   "price_total": 4300,
+   "price": 861,
+   "price_total": 4303,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -110,8 +110,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1055,
-   "price_total": 5276,
+   "price": 1056,
+   "price_total": 5280,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -126,8 +126,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1266,
-   "price_total": 6329,
+   "price": 1267,
+   "price_total": 6333,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -142,8 +142,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1763,
-   "price_total": 8815,
+   "price": 1764,
+   "price_total": 8821,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -158,8 +158,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1889,
-   "price_total": 9444,
+   "price": 1890,
+   "price_total": 9450,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   {
    "type": "round_trip",
-   "price": 2012,
-   "price_total": 10059,
+   "price": 2013,
+   "price_total": 10065,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -190,8 +190,8 @@
   },
   {
    "type": "round_trip",
-   "price": 2285,
-   "price_total": 11425,
+   "price": 2286,
+   "price_total": 11432,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -206,8 +206,8 @@
   },
   {
    "type": "round_trip",
-   "price": 6668,
-   "price_total": 33339,
+   "price": 6672,
+   "price_total": 33360,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -230,10 +230,10 @@
   "2026-12-20": 215,
   "2026-12-21": 210,
   "2026-12-28": 600,
-  "2026-12-29": 600,
+  "2026-12-29": 650,
   "2026-12-30": 670,
   "2026-12-31": 520,
-  "2027-01-03": 487
+  "2027-01-03": 461
  },
  "corendon_per_day": {
   "2026-12-16": 433,
