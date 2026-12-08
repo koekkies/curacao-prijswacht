@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-08T03:24:32+00:00",
+ "scanned_at": "2026-12-08T04:23:36+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -126,7 +126,7 @@
   {
    "type": "one_way",
    "price": 669,
-   "price_total": 3346,
+   "price_total": 3344,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -142,7 +142,7 @@
   {
    "type": "one_way",
    "price": 680,
-   "price_total": 3402,
+   "price_total": 3401,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -216,7 +216,7 @@
   {
    "type": "one_way",
    "price": 1103,
-   "price_total": 5515,
+   "price_total": 5513,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -231,8 +231,8 @@
   },
   {
    "type": "one_way",
-   "price": 1148,
-   "price_total": 5739,
+   "price": 1147,
+   "price_total": 5737,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -247,8 +247,8 @@
   },
   {
    "type": "one_way",
-   "price": 1578,
-   "price_total": 7888,
+   "price": 1577,
+   "price_total": 7885,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -284,8 +284,24 @@
   },
   {
    "type": "one_way",
-   "price": 1782,
-   "price_total": 8909,
+   "price": 1669,
+   "price_total": 8347,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "COPA, KLM",
+   "direct": false,
+   "stops": 1,
+   "dep_time": "15:37",
+   "arr_time": "11:10",
+   "duration": "14u 33m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
+  {
+   "type": "one_way",
+   "price": 1781,
+   "price_total": 8905,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 1983,
-   "price_total": 9914,
+   "price": 1982,
+   "price_total": 9909,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +332,8 @@
   },
   {
    "type": "one_way",
-   "price": 1984,
-   "price_total": 9921,
+   "price": 1983,
+   "price_total": 9917,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -329,32 +345,16 @@
    "duration": "20u 40m",
    "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
-   "price": 2988,
-   "price_total": 14939,
-   "pax": 5,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "COPA, KLM",
-   "direct": false,
-   "stops": 1,
-   "dep_time": "15:37",
-   "arr_time": "11:10",
-   "duration": "14u 33m",
-   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
+  "2026-12-28": 322,
   "2026-12-29": 304,
   "2026-12-30": 450,
   "2026-12-31": 420,
-  "2027-01-01": 920,
-  "2027-01-02": 835,
-  "2027-01-03": 900
+  "2027-01-01": 835,
+  "2027-01-02": 870,
+  "2027-01-03": 800
  },
  "corendon_per_day": {
   "2026-12-30": 433,
