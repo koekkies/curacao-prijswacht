@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-08T18:03:18+00:00",
+ "scanned_at": "2026-12-08T18:58:14+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -10,8 +10,24 @@
   "flex": 0,
   "pax": 5
  },
- "count": 2,
+ "count": 4,
  "flights": [
+  {
+   "type": "round_trip",
+   "price": 788,
+   "price_total": 3940,
+   "pax": 5,
+   "out": "2026-12-17",
+   "ret": "2026-12-31",
+   "airline": "KLM",
+   "direct": true,
+   "stops": 0,
+   "dep_time": "20:50",
+   "arr_time": "10:50",
+   "duration": "9u",
+   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
   {
    "type": "round_trip",
    "price": 830,
@@ -43,21 +59,37 @@
    "duration": "9u 50m",
    "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
+  },
+  {
+   "type": "round_trip",
+   "price": 6667,
+   "price_total": 33335,
+   "pax": 5,
+   "out": "2026-12-17",
+   "ret": "2026-12-31",
+   "airline": "American, British Airways",
+   "direct": false,
+   "stops": 2,
+   "dep_time": "17:42",
+   "arr_time": "16:10",
+   "duration": "17u 28m",
+   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
   }
  ],
  "tui_per_day": {
   "2026-12-14": 200,
   "2026-12-15": 174,
-  "2026-12-16": 210,
-  "2026-12-17": 296,
-  "2026-12-19": 245,
+  "2026-12-16": 183,
+  "2026-12-17": 270,
+  "2026-12-19": 250,
   "2026-12-20": 215,
   "2026-12-21": 210,
-  "2026-12-28": 700,
+  "2026-12-28": 609,
   "2026-12-29": 650,
   "2026-12-30": 670,
-  "2026-12-31": 452,
-  "2027-01-03": 461
+  "2026-12-31": 520,
+  "2027-01-03": 530
  },
  "corendon_per_day": {
   "2026-12-16": 433,
@@ -67,7 +99,7 @@
  },
  "klm_per_day": {},
  "log": [
-  "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 2 vluchten",
+  "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 4 vluchten",
   "[2026-12-17 → 2026-12-31] TUI 2026-12-17 → 2026-12-31: 3 vluchten",
   "[2026-12-17 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-17: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
