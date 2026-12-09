@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-09T21:54:54+00:00",
+ "scanned_at": "2026-12-09T22:54:46+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -126,7 +126,7 @@
   {
    "type": "one_way",
    "price": 667,
-   "price_total": 3336,
+   "price_total": 3337,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -141,8 +141,8 @@
   },
   {
    "type": "one_way",
-   "price": 678,
-   "price_total": 3392,
+   "price": 679,
+   "price_total": 3393,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -215,8 +215,8 @@
   },
   {
    "type": "one_way",
-   "price": 1100,
-   "price_total": 5502,
+   "price": 1101,
+   "price_total": 5503,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -232,7 +232,7 @@
   {
    "type": "one_way",
    "price": 1145,
-   "price_total": 5725,
+   "price_total": 5726,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -248,7 +248,7 @@
   {
    "type": "one_way",
    "price": 1249,
-   "price_total": 6246,
+   "price_total": 6247,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -264,7 +264,7 @@
   {
    "type": "one_way",
    "price": 1573,
-   "price_total": 7865,
+   "price_total": 7866,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -301,7 +301,7 @@
   {
    "type": "one_way",
    "price": 1977,
-   "price_total": 9885,
+   "price_total": 9886,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -317,7 +317,7 @@
   {
    "type": "one_way",
    "price": 1979,
-   "price_total": 9893,
+   "price_total": 9894,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -333,7 +333,7 @@
   {
    "type": "one_way",
    "price": 5250,
-   "price_total": 26248,
+   "price_total": 26251,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -349,12 +349,12 @@
  ],
  "tui_per_day": {
   "2026-12-28": 350,
-  "2026-12-29": 287,
+  "2026-12-29": 330,
   "2026-12-30": 490,
   "2026-12-31": 390,
   "2027-01-01": 920,
-  "2027-01-02": 870,
-  "2027-01-03": 783
+  "2027-01-02": 835,
+  "2027-01-03": 900
  },
  "corendon_per_day": {
   "2026-12-30": 433,
