@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-10T08:21:39+00:00",
+ "scanned_at": "2026-12-10T09:22:31+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -34,8 +34,8 @@
   },
   {
    "type": "one_way",
-   "price": 390,
-   "price_total": 1951,
+   "price": 391,
+   "price_total": 1954,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -90,8 +90,8 @@
   },
   {
    "type": "one_way",
-   "price": 460,
-   "price_total": 2301,
+   "price": 461,
+   "price_total": 2305,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -125,8 +125,8 @@
   },
   {
    "type": "one_way",
-   "price": 669,
-   "price_total": 3347,
+   "price": 671,
+   "price_total": 3353,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -141,8 +141,8 @@
   },
   {
    "type": "one_way",
-   "price": 681,
-   "price_total": 3403,
+   "price": 682,
+   "price_total": 3409,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -157,8 +157,8 @@
   },
   {
    "type": "one_way",
-   "price": 720,
-   "price_total": 3602,
+   "price": 721,
+   "price_total": 3607,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -194,8 +194,8 @@
   },
   {
    "type": "one_way",
-   "price": 852,
-   "price_total": 4258,
+   "price": 853,
+   "price_total": 4266,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -231,8 +231,8 @@
   },
   {
    "type": "one_way",
-   "price": 978,
-   "price_total": 4888,
+   "price": 979,
+   "price_total": 4897,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -247,8 +247,8 @@
   },
   {
    "type": "one_way",
-   "price": 1104,
-   "price_total": 5522,
+   "price": 1107,
+   "price_total": 5533,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -263,8 +263,8 @@
   },
   {
    "type": "one_way",
-   "price": 1578,
-   "price_total": 7890,
+   "price": 1581,
+   "price_total": 7905,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +300,8 @@
   },
   {
    "type": "one_way",
-   "price": 1983,
-   "price_total": 9917,
+   "price": 1987,
+   "price_total": 9935,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 1985,
-   "price_total": 9924,
+   "price": 1989,
+   "price_total": 9943,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,8 +332,8 @@
   },
   {
    "type": "one_way",
-   "price": 5266,
-   "price_total": 26331,
+   "price": 5276,
+   "price_total": 26381,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -350,7 +350,7 @@
  "tui_per_day": {
   "2026-12-28": 350,
   "2026-12-29": 330,
-  "2026-12-30": 520,
+  "2026-12-30": 452,
   "2026-12-31": 390,
   "2027-01-01": 920,
   "2027-01-02": 960,
