@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-11T19:43:51+00:00",
+ "scanned_at": "2026-12-11T20:46:01+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -16,7 +16,7 @@
   {
    "type": "one_way",
    "price": 360,
-   "price_exact": 359.57000000000005,
+   "price_exact": 359.57,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -126,7 +126,7 @@
   {
    "type": "one_way",
    "price": 686,
-   "price_total": 3430,
+   "price_total": 3429,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -157,8 +157,8 @@
   },
   {
    "type": "one_way",
-   "price": 765,
-   "price_total": 3823,
+   "price": 764,
+   "price_total": 3822,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -195,7 +195,7 @@
   {
    "type": "one_way",
    "price": 858,
-   "price_total": 4292,
+   "price_total": 4291,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -232,7 +232,7 @@
   {
    "type": "one_way",
    "price": 985,
-   "price_total": 4927,
+   "price_total": 4926,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -248,7 +248,7 @@
   {
    "type": "one_way",
    "price": 1113,
-   "price_total": 5566,
+   "price_total": 5564,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -284,8 +284,8 @@
   },
   {
    "type": "one_way",
-   "price": 1591,
-   "price_total": 7953,
+   "price": 1590,
+   "price_total": 7951,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +300,8 @@
   },
   {
    "type": "one_way",
-   "price": 1999,
-   "price_total": 9995,
+   "price": 1998,
+   "price_total": 9992,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 2001,
-   "price_total": 10003,
+   "price": 2000,
+   "price_total": 10000,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -337,8 +337,8 @@
   "2026-12-30": 530,
   "2026-12-31": 390,
   "2027-01-01": 920,
-  "2027-01-02": 853,
-  "2027-01-03": 900
+  "2027-01-02": 960,
+  "2027-01-03": 783
  },
  "corendon_per_day": {
   "2026-12-30": 433,
