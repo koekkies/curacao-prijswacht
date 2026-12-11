@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-11T08:10:43+00:00",
+ "scanned_at": "2026-12-11T09:13:23+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -125,8 +125,8 @@
   },
   {
    "type": "one_way",
-   "price": 680,
-   "price_total": 3400,
+   "price": 678,
+   "price_total": 3391,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -157,8 +157,8 @@
   },
   {
    "type": "one_way",
-   "price": 758,
-   "price_total": 3790,
+   "price": 756,
+   "price_total": 3779,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -194,8 +194,8 @@
   },
   {
    "type": "one_way",
-   "price": 851,
-   "price_total": 4255,
+   "price": 849,
+   "price_total": 4243,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -231,8 +231,8 @@
   },
   {
    "type": "one_way",
-   "price": 977,
-   "price_total": 4884,
+   "price": 974,
+   "price_total": 4870,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -247,8 +247,8 @@
   },
   {
    "type": "one_way",
-   "price": 1243,
-   "price_total": 6215,
+   "price": 1240,
+   "price_total": 6198,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -263,8 +263,8 @@
   },
   {
    "type": "one_way",
-   "price": 1577,
-   "price_total": 7884,
+   "price": 1572,
+   "price_total": 7861,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +300,8 @@
   },
   {
    "type": "one_way",
-   "price": 1982,
-   "price_total": 9908,
+   "price": 1976,
+   "price_total": 9880,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 1983,
-   "price_total": 9916,
+   "price": 1978,
+   "price_total": 9888,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,13 +332,13 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
-  "2026-12-29": 330,
+  "2026-12-28": 322,
+  "2026-12-29": 287,
   "2026-12-30": 530,
   "2026-12-31": 390,
   "2027-01-01": 920,
   "2027-01-02": 960,
-  "2027-01-03": 900
+  "2027-01-03": 783
  },
  "corendon_per_day": {
   "2026-12-30": 433,
