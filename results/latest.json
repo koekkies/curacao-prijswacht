@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-11T18:43:37+00:00",
+ "scanned_at": "2026-12-11T19:43:51+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -16,7 +16,7 @@
   {
    "type": "one_way",
    "price": 360,
-   "price_exact": 359.57,
+   "price_exact": 359.57000000000005,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -158,7 +158,7 @@
   {
    "type": "one_way",
    "price": 765,
-   "price_total": 3824,
+   "price_total": 3823,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -194,8 +194,8 @@
   },
   {
    "type": "one_way",
-   "price": 859,
-   "price_total": 4293,
+   "price": 858,
+   "price_total": 4292,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -231,8 +231,8 @@
   },
   {
    "type": "one_way",
-   "price": 986,
-   "price_total": 4928,
+   "price": 985,
+   "price_total": 4927,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -248,7 +248,7 @@
   {
    "type": "one_way",
    "price": 1113,
-   "price_total": 5567,
+   "price_total": 5566,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -285,7 +285,7 @@
   {
    "type": "one_way",
    "price": 1591,
-   "price_total": 7954,
+   "price_total": 7953,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -301,7 +301,7 @@
   {
    "type": "one_way",
    "price": 1999,
-   "price_total": 9997,
+   "price_total": 9995,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -317,7 +317,7 @@
   {
    "type": "one_way",
    "price": 2001,
-   "price_total": 10004,
+   "price_total": 10003,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -337,8 +337,8 @@
   "2026-12-30": 530,
   "2026-12-31": 390,
   "2027-01-01": 920,
-  "2027-01-02": 960,
-  "2027-01-03": 800
+  "2027-01-02": 853,
+  "2027-01-03": 900
  },
  "corendon_per_day": {
   "2026-12-30": 433,
