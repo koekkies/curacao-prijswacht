@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-11T04:02:34+00:00",
+ "scanned_at": "2026-12-11T05:00:09+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -16,7 +16,7 @@
   {
    "type": "one_way",
    "price": 360,
-   "price_exact": 359.57,
+   "price_exact": 359.57000000000005,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -126,7 +126,7 @@
   {
    "type": "one_way",
    "price": 681,
-   "price_total": 3405,
+   "price_total": 3407,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -158,7 +158,7 @@
   {
    "type": "one_way",
    "price": 801,
-   "price_total": 4003,
+   "price_total": 4005,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -194,8 +194,8 @@
   },
   {
    "type": "one_way",
-   "price": 852,
-   "price_total": 4261,
+   "price": 853,
+   "price_total": 4263,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -231,8 +231,8 @@
   },
   {
    "type": "one_way",
-   "price": 978,
-   "price_total": 4891,
+   "price": 979,
+   "price_total": 4894,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -247,8 +247,8 @@
   },
   {
    "type": "one_way",
-   "price": 1245,
-   "price_total": 6225,
+   "price": 1246,
+   "price_total": 6228,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -263,8 +263,8 @@
   },
   {
    "type": "one_way",
-   "price": 1579,
-   "price_total": 7896,
+   "price": 1580,
+   "price_total": 7899,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +300,8 @@
   },
   {
    "type": "one_way",
-   "price": 1985,
-   "price_total": 9923,
+   "price": 1986,
+   "price_total": 9928,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 1986,
-   "price_total": 9931,
+   "price": 1987,
+   "price_total": 9936,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,13 +332,13 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 304,
+  "2026-12-28": 350,
   "2026-12-29": 330,
-  "2026-12-30": 530,
+  "2026-12-30": 461,
   "2026-12-31": 390,
-  "2027-01-01": 800,
-  "2027-01-02": 870,
-  "2027-01-03": 783
+  "2027-01-01": 920,
+  "2027-01-02": 960,
+  "2027-01-03": 900
  },
  "corendon_per_day": {
   "2026-12-30": 433,
