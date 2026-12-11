@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-11T07:10:43+00:00",
+ "scanned_at": "2026-12-11T08:10:43+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -16,7 +16,7 @@
   {
    "type": "one_way",
    "price": 360,
-   "price_exact": 359.57000000000005,
+   "price_exact": 359.57,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -125,8 +125,8 @@
   },
   {
    "type": "one_way",
-   "price": 681,
-   "price_total": 3404,
+   "price": 680,
+   "price_total": 3400,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -157,8 +157,8 @@
   },
   {
    "type": "one_way",
-   "price": 759,
-   "price_total": 3795,
+   "price": 758,
+   "price_total": 3790,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -187,15 +187,15 @@
    "duration": "",
    "flight_no": "",
    "seats_left": null,
-   "availability": "beperkt aantal stoelen",
+   "availability": "",
    "pax": 5,
    "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
    "source": "Corendon.com"
   },
   {
    "type": "one_way",
-   "price": 852,
-   "price_total": 4260,
+   "price": 851,
+   "price_total": 4255,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -231,8 +231,8 @@
   },
   {
    "type": "one_way",
-   "price": 978,
-   "price_total": 4890,
+   "price": 977,
+   "price_total": 4884,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -247,8 +247,8 @@
   },
   {
    "type": "one_way",
-   "price": 1245,
-   "price_total": 6223,
+   "price": 1243,
+   "price_total": 6215,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -263,8 +263,8 @@
   },
   {
    "type": "one_way",
-   "price": 1579,
-   "price_total": 7894,
+   "price": 1577,
+   "price_total": 7884,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -293,15 +293,15 @@
    "duration": "",
    "flight_no": "",
    "seats_left": null,
-   "availability": "laatste stoelen",
+   "availability": "",
    "pax": 5,
    "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
    "source": "Corendon.com"
   },
   {
    "type": "one_way",
-   "price": 1984,
-   "price_total": 9920,
+   "price": 1982,
+   "price_total": 9908,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 1986,
-   "price_total": 9928,
+   "price": 1983,
+   "price_total": 9916,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,7 +332,7 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 304,
+  "2026-12-28": 350,
   "2026-12-29": 330,
   "2026-12-30": 530,
   "2026-12-31": 390,
