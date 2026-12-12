@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-12T11:26:15+00:00",
+ "scanned_at": "2026-12-12T12:25:42+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -10,7 +10,7 @@
   "flex": 0,
   "pax": 5
  },
- "count": 10,
+ "count": 9,
  "flights": [
   {
    "type": "round_trip",
@@ -142,22 +142,6 @@
   },
   {
    "type": "round_trip",
-   "price": 2210,
-   "price_total": 11052,
-   "pax": 5,
-   "out": "2026-12-18",
-   "ret": "2026-12-31",
-   "airline": "COPA, Iberia",
-   "direct": false,
-   "stops": 2,
-   "dep_time": "13:17",
-   "arr_time": "22:15",
-   "duration": "27u 58m",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-18+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
    "price": 6724,
    "price_total": 33619,
    "pax": 5,
@@ -176,8 +160,8 @@
  "tui_per_day": {
   "2026-12-14": 200,
   "2026-12-15": 174,
-  "2026-12-16": 420,
-  "2026-12-20": 187,
+  "2026-12-16": 365,
+  "2026-12-20": 215,
   "2026-12-21": 210,
   "2026-12-28": 730,
   "2026-12-29": 720,
@@ -196,7 +180,7 @@
   "[2026-12-17 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-17: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] KLM 2026-12-17 → 2026-12-31: 0 vluchten (geen antwoord van KLM)",
-  "[2026-12-18 → 2026-12-31] 2026-12-18 → 2026-12-31: 5 vluchten",
+  "[2026-12-18 → 2026-12-31] 2026-12-18 → 2026-12-31: 4 vluchten",
   "[2026-12-18 → 2026-12-31] TUI 2026-12-18 → 2026-12-31: 0 vluchten",
   "[2026-12-18 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-18: 4 vlucht(en)",
   "[2026-12-18 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
