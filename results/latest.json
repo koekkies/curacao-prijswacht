@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-12T11:18:58+00:00",
+ "scanned_at": "2026-12-12T12:20:24+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -11,7 +11,7 @@
   "adults": 2,
   "children": 3
  },
- "count": 19,
+ "count": 18,
  "flights": [
   {
    "type": "one_way",
@@ -72,7 +72,7 @@
   {
    "type": "one_way",
    "price": 498,
-   "price_exact": 497.87,
+   "price_exact": 497.87000000000006,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -154,26 +154,6 @@
    "duration": "9u 50m",
    "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
-   "price": 768,
-   "price_total": 3840,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "KLM (klm.nl)",
-   "direct": true,
-   "stops": 0,
-   "via": "",
-   "dep_time": "17:50",
-   "arr_time": "08:00",
-   "arr_date": "2027-01-01",
-   "duration": "9u 10m",
-   "flight_no": "KL736",
-   "seats_left": 9,
-   "pax": 5,
-   "url": "https://www.klm.nl/search/offers?pax=5:0:0:0:0:0:0:0&cabinClass=ECONOMY&activeConnection=0&connections=CUR:A:20261231%3EAMS:A&bookingFlow=LEISURE",
-   "source": "KLM.nl"
   },
   {
    "type": "one_way",
@@ -352,7 +332,7 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
+  "2026-12-28": 304,
   "2026-12-29": 330,
   "2026-12-30": 530,
   "2026-12-31": 390,
@@ -366,13 +346,11 @@
   "2027-01-03": 943,
   "2027-01-05": 818
  },
- "klm_per_day": {
-  "2026-12-31": 768
- },
+ "klm_per_day": {},
  "log": [
   "2026-12-31 : 11 vluchten",
   "TUI 2026-12-31: 3 vluchten",
   "Corendon.com curacao→amsterdam rond 2026-12-31: 4 vlucht(en)",
-  "KLM 2026-12-31: 1 vluchten"
+  "KLM 2026-12-31: 0 vluchten (geen antwoord van KLM)"
  ]
 }
