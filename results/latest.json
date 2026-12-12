@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-12T06:11:57+00:00",
+ "scanned_at": "2026-12-12T07:12:21+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -16,7 +16,7 @@
   {
    "type": "one_way",
    "price": 360,
-   "price_exact": 359.57000000000005,
+   "price_exact": 359.57,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
