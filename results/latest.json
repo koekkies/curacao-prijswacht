@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-14T11:10:54+00:00",
+ "scanned_at": "2026-12-14T12:10:52+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -11,7 +11,7 @@
   "adults": 2,
   "children": 3
  },
- "count": 19,
+ "count": 18,
  "flights": [
   {
    "type": "one_way",
@@ -158,7 +158,7 @@
   {
    "type": "one_way",
    "price": 804,
-   "price_total": 4019,
+   "price_total": 4020,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -173,24 +173,19 @@
   },
   {
    "type": "one_way",
-   "price": 818,
-   "price_exact": 818.0,
-   "sold_out": false,
-   "out": "2027-01-05",
-   "ret": null,
-   "airline": "Corendon (corendon.com)",
-   "direct": true,
-   "stops": 0,
-   "via": "",
-   "dep_time": "20:20",
-   "arr_time": "11:05",
-   "duration": "",
-   "flight_no": "",
-   "seats_left": null,
-   "availability": "",
+   "price": 851,
+   "price_total": 4254,
    "pax": 5,
-   "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
-   "source": "Corendon.com"
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "Avianca, Iberia",
+   "direct": false,
+   "stops": 2,
+   "dep_time": "18:20",
+   "arr_time": "18:55",
+   "duration": "19u 35m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
   },
   {
    "type": "one_way",
@@ -231,40 +226,29 @@
   },
   {
    "type": "one_way",
-   "price": 982,
-   "price_total": 4911,
-   "pax": 5,
-   "out": "2026-12-31",
+   "price": 1028,
+   "price_exact": 1028.0,
+   "sold_out": false,
+   "out": "2027-01-01",
    "ret": null,
-   "airline": "Avianca, Iberia",
-   "direct": false,
-   "stops": 2,
-   "dep_time": "18:20",
-   "arr_time": "22:20",
-   "duration": "23u",
-   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
-   "price": 1067,
-   "price_total": 5333,
+   "airline": "Corendon (corendon.com)",
+   "direct": true,
+   "stops": 0,
+   "via": "",
+   "dep_time": "20:45",
+   "arr_time": "11:30",
+   "duration": "",
+   "flight_no": "",
+   "seats_left": null,
+   "availability": "laatste stoelen",
    "pax": 5,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "Avianca, Iberia",
-   "direct": false,
-   "stops": 2,
-   "dep_time": "18:20",
-   "arr_time": "18:55",
-   "duration": "19u 35m",
-   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
+   "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
+   "source": "Corendon.com"
   },
   {
    "type": "one_way",
    "price": 1109,
-   "price_total": 5546,
+   "price_total": 5547,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +284,8 @@
   },
   {
    "type": "one_way",
-   "price": 1586,
-   "price_total": 7931,
+   "price": 1587,
+   "price_total": 7933,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -317,7 +301,7 @@
   {
    "type": "one_way",
    "price": 1994,
-   "price_total": 9968,
+   "price_total": 9970,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 1995,
-   "price_total": 9976,
+   "price": 1996,
+   "price_total": 9978,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -358,13 +342,13 @@
  },
  "corendon_per_day": {
   "2026-12-30": 433,
+  "2027-01-01": 1028,
   "2027-01-02": 1582,
-  "2027-01-03": 943,
-  "2027-01-05": 818
+  "2027-01-03": 943
  },
  "klm_per_day": {},
  "log": [
-  "2026-12-31 : 12 vluchten",
+  "2026-12-31 : 11 vluchten",
   "TUI 2026-12-31: 3 vluchten",
   "Corendon.com curacao→amsterdam rond 2026-12-31: 4 vlucht(en)",
   "KLM 2026-12-31: 0 vluchten (geen antwoord van KLM)"
