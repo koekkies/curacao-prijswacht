@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-14T17:31:27+00:00",
+ "scanned_at": "2026-12-14T18:31:25+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -35,7 +35,7 @@
   {
    "type": "one_way",
    "price": 400,
-   "price_total": 2002,
+   "price_total": 2000,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -90,8 +90,8 @@
   },
   {
    "type": "one_way",
-   "price": 641,
-   "price_total": 3203,
+   "price": 640,
+   "price_total": 3200,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -126,7 +126,7 @@
   {
    "type": "one_way",
    "price": 688,
-   "price_total": 3440,
+   "price_total": 3439,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -141,8 +141,8 @@
   },
   {
    "type": "one_way",
-   "price": 721,
-   "price_total": 3603,
+   "price": 720,
+   "price_total": 3600,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -158,7 +158,7 @@
   {
    "type": "one_way",
    "price": 808,
-   "price_total": 4042,
+   "price_total": 4041,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -174,7 +174,7 @@
   {
    "type": "one_way",
    "price": 855,
-   "price_total": 4277,
+   "price_total": 4276,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -190,7 +190,7 @@
   {
    "type": "one_way",
    "price": 861,
-   "price_total": 4305,
+   "price_total": 4304,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -248,7 +248,7 @@
   {
    "type": "one_way",
    "price": 1115,
-   "price_total": 5577,
+   "price_total": 5576,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -284,8 +284,24 @@
   },
   {
    "type": "one_way",
-   "price": 2005,
-   "price_total": 10025,
+   "price": 1595,
+   "price_total": 7974,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "Avianca, British Airways",
+   "direct": false,
+   "stops": 2,
+   "dep_time": "18:20",
+   "arr_time": "19:35",
+   "duration": "20u 15m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
+  {
+   "type": "one_way",
+   "price": 2004,
+   "price_total": 10022,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 2007,
-   "price_total": 10033,
+   "price": 2006,
+   "price_total": 10030,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -313,31 +329,15 @@
    "duration": "20u 40m",
    "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
-   "price": 5236,
-   "price_total": 26179,
-   "pax": 5,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "Avianca, British Airways",
-   "direct": false,
-   "stops": 2,
-   "dep_time": "18:20",
-   "arr_time": "19:35",
-   "duration": "20u 15m",
-   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
-  "2026-12-29": 330,
+  "2026-12-28": 304,
+  "2026-12-29": 287,
   "2026-12-30": 490,
   "2026-12-31": 400,
   "2027-01-01": 920,
-  "2027-01-02": 818,
+  "2027-01-02": 940,
   "2027-01-03": 860
  },
  "corendon_per_day": {
