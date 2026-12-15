@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-15T18:26:22+00:00",
+ "scanned_at": "2026-12-15T19:28:37+00:00",
  "request": {
   "type": "round_trip",
   "out": [
@@ -10,12 +10,12 @@
   "flex": 0,
   "pax": 5
  },
- "count": 9,
+ "count": 8,
  "flights": [
   {
    "type": "round_trip",
    "price": 795,
-   "price_total": 3974,
+   "price_total": 3977,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -31,23 +31,7 @@
   {
    "type": "round_trip",
    "price": 795,
-   "price_total": 3974,
-   "pax": 5,
-   "out": "2026-12-17",
-   "ret": "2026-12-31",
-   "airline": "KLM",
-   "direct": true,
-   "stops": 0,
-   "dep_time": "20:50",
-   "arr_time": "10:50",
-   "duration": "9u",
-   "url": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+CUR+on+2026-12-17+through+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "round_trip",
-   "price": 795,
-   "price_total": 3974,
+   "price_total": 3977,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -62,8 +46,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1055,
-   "price_total": 5273,
+   "price": 896,
+   "price_total": 4479,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -78,8 +62,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1291,
-   "price_total": 6454,
+   "price": 1292,
+   "price_total": 6459,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -94,8 +78,8 @@
   },
   {
    "type": "round_trip",
-   "price": 1504,
-   "price_total": 7518,
+   "price": 1505,
+   "price_total": 7524,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -110,8 +94,8 @@
   },
   {
    "type": "round_trip",
-   "price": 2210,
-   "price_total": 11052,
+   "price": 2212,
+   "price_total": 11061,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -126,8 +110,8 @@
   },
   {
    "type": "round_trip",
-   "price": 3230,
-   "price_total": 16149,
+   "price": 3232,
+   "price_total": 16162,
    "pax": 5,
    "out": "2026-12-18",
    "ret": "2026-12-31",
@@ -142,8 +126,8 @@
   },
   {
    "type": "round_trip",
-   "price": 6739,
-   "price_total": 33694,
+   "price": 6744,
+   "price_total": 33721,
    "pax": 5,
    "out": "2026-12-17",
    "ret": "2026-12-31",
@@ -158,10 +142,10 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-15": 174,
+  "2026-12-15": 200,
   "2026-12-20": 420,
   "2026-12-21": 200,
-  "2026-12-29": 660
+  "2026-12-29": 574
  },
  "corendon_per_day": {
   "2026-12-16": 203,
@@ -171,7 +155,7 @@
  },
  "klm_per_day": {},
  "log": [
-  "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 4 vluchten",
+  "[2026-12-17 → 2026-12-31] 2026-12-17 → 2026-12-31: 3 vluchten",
   "[2026-12-17 → 2026-12-31] TUI 2026-12-17 → 2026-12-31: 0 vluchten",
   "[2026-12-17 → 2026-12-31] Corendon.com curacao→amsterdam rond 2026-12-17: 4 vlucht(en)",
   "[2026-12-17 → 2026-12-31] Corendon.com amsterdam→curacao rond 2026-12-31: 4 vlucht(en)",
