@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-15T02:48:06+00:00",
+ "scanned_at": "2026-12-15T03:46:37+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -11,7 +11,7 @@
   "adults": 2,
   "children": 3
  },
- "count": 18,
+ "count": 19,
  "flights": [
   {
    "type": "one_way",
@@ -174,7 +174,7 @@
   {
    "type": "one_way",
    "price": 855,
-   "price_total": 4273,
+   "price_total": 4274,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -190,7 +190,7 @@
   {
    "type": "one_way",
    "price": 860,
-   "price_total": 4300,
+   "price_total": 4301,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -247,6 +247,22 @@
   },
   {
    "type": "one_way",
+   "price": 1115,
+   "price_total": 5573,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "Avianca, Lufthansa",
+   "direct": false,
+   "stops": 2,
+   "dep_time": "18:20",
+   "arr_time": "22:35",
+   "duration": "23u 15m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
+  {
+   "type": "one_way",
    "price": 1138,
    "price_exact": 1138.0,
    "sold_out": false,
@@ -268,24 +284,24 @@
   },
   {
    "type": "one_way",
-   "price": 1163,
-   "price_total": 5815,
+   "price": 1594,
+   "price_total": 7970,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
-   "airline": "Avianca, Lufthansa",
+   "airline": "Avianca, British Airways",
    "direct": false,
    "stops": 2,
    "dep_time": "18:20",
-   "arr_time": "22:35",
-   "duration": "23u 15m",
+   "arr_time": "22:00",
+   "duration": "22u 40m",
    "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
    "source": "Google Flights"
   },
   {
    "type": "one_way",
    "price": 2003,
-   "price_total": 10015,
+   "price_total": 10017,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 2004,
-   "price_total": 10022,
+   "price": 2005,
+   "price_total": 10024,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +332,8 @@
   },
   {
    "type": "one_way",
-   "price": 5283,
-   "price_total": 26414,
+   "price": 5284,
+   "price_total": 26419,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,12 +348,12 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
-  "2026-12-29": 300,
+  "2026-12-28": 304,
+  "2026-12-29": 261,
   "2026-12-30": 440,
   "2026-12-31": 400,
   "2027-01-01": 920,
-  "2027-01-02": 940,
+  "2027-01-02": 818,
   "2027-01-03": 860
  },
  "corendon_per_day": {
@@ -348,7 +364,7 @@
  },
  "klm_per_day": {},
  "log": [
-  "2026-12-31 : 11 vluchten",
+  "2026-12-31 : 12 vluchten",
   "TUI 2026-12-31: 3 vluchten",
   "Corendon.com curacao→amsterdam rond 2026-12-31: 4 vlucht(en)",
   "KLM 2026-12-31: 0 vluchten (geen antwoord van KLM)"
