@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-15T11:02:16+00:00",
+ "scanned_at": "2026-12-15T12:04:21+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -213,8 +213,8 @@
   },
   {
    "type": "one_way",
-   "price": 855,
-   "price_total": 4273,
+   "price": 854,
+   "price_total": 4272,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -601,7 +601,7 @@
   {
    "type": "one_way",
    "price": 2003,
-   "price_total": 10014,
+   "price_total": 10013,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -617,7 +617,7 @@
   {
    "type": "one_way",
    "price": 2004,
-   "price_total": 10022,
+   "price_total": 10021,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -633,7 +633,7 @@
   {
    "type": "one_way",
    "price": 5282,
-   "price_total": 26410,
+   "price_total": 26408,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -653,7 +653,7 @@
   "2026-12-30": 440,
   "2026-12-31": 400,
   "2027-01-01": 920,
-  "2027-01-02": 818,
+  "2027-01-02": 940,
   "2027-01-03": 860
  },
  "corendon_per_day": {
