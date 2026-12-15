@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-15T04:55:11+00:00",
+ "scanned_at": "2026-12-15T05:56:10+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -125,8 +125,8 @@
   },
   {
    "type": "one_way",
-   "price": 687,
-   "price_total": 3437,
+   "price": 688,
+   "price_total": 3438,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -198,7 +198,7 @@
   {
    "type": "one_way",
    "price": 808,
-   "price_total": 4038,
+   "price_total": 4039,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -214,7 +214,7 @@
   {
    "type": "one_way",
    "price": 855,
-   "price_total": 4274,
+   "price_total": 4275,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -230,7 +230,7 @@
   {
    "type": "one_way",
    "price": 860,
-   "price_total": 4301,
+   "price_total": 4302,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -324,6 +324,22 @@
    "pax": 5,
    "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
    "source": "Corendon.com"
+  },
+  {
+   "type": "one_way",
+   "price": 992,
+   "price_total": 4962,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "Avianca, Lufthansa",
+   "direct": false,
+   "stops": 2,
+   "dep_time": "18:20",
+   "arr_time": "22:35",
+   "duration": "23u 15m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
   },
   {
    "type": "one_way",
@@ -487,22 +503,6 @@
   },
   {
    "type": "one_way",
-   "price": 1113,
-   "price_total": 5565,
-   "pax": 5,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "Avianca, Lufthansa",
-   "direct": false,
-   "stops": 2,
-   "dep_time": "18:20",
-   "arr_time": "22:35",
-   "duration": "23u 15m",
-   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
-   "source": "Google Flights"
-  },
-  {
-   "type": "one_way",
    "price": 1124,
    "price_total": 5621,
    "out": "2026-12-31",
@@ -584,8 +584,8 @@
   },
   {
    "type": "one_way",
-   "price": 1593,
-   "price_total": 7967,
+   "price": 1431,
+   "price_total": 7153,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -600,8 +600,8 @@
   },
   {
    "type": "one_way",
-   "price": 2003,
-   "price_total": 10016,
+   "price": 2004,
+   "price_total": 10019,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -617,7 +617,7 @@
   {
    "type": "one_way",
    "price": 2005,
-   "price_total": 10024,
+   "price_total": 10026,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -632,8 +632,8 @@
   },
   {
    "type": "one_way",
-   "price": 5283,
-   "price_total": 26415,
+   "price": 5284,
+   "price_total": 26422,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -649,12 +649,12 @@
  ],
  "tui_per_day": {
   "2026-12-28": 350,
-  "2026-12-29": 261,
+  "2026-12-29": 300,
   "2026-12-30": 440,
-  "2026-12-31": 400,
-  "2027-01-01": 920,
+  "2026-12-31": 348,
+  "2027-01-01": 835,
   "2027-01-02": 940,
-  "2027-01-03": 748
+  "2027-01-03": 860
  },
  "corendon_per_day": {
   "2026-12-30": 433,
