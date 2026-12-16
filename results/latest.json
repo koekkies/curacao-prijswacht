@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-16T14:01:33+00:00",
+ "scanned_at": "2026-12-16T14:12:57+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -13,6 +13,27 @@
  },
  "count": 7,
  "flights": [
+  {
+   "type": "one_way",
+   "price": 323,
+   "price_exact": 323.0,
+   "sold_out": false,
+   "out": "2026-12-30",
+   "ret": null,
+   "airline": "Corendon (corendon.com)",
+   "direct": true,
+   "stops": 0,
+   "via": "",
+   "dep_time": "20:45",
+   "arr_time": "11:30",
+   "duration": "",
+   "flight_no": "",
+   "seats_left": null,
+   "availability": "",
+   "pax": 5,
+   "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
+   "source": "Corendon.com"
+  },
   {
    "type": "one_way",
    "price": 369,
@@ -31,27 +52,6 @@
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
-  },
-  {
-   "type": "one_way",
-   "price": 433,
-   "price_exact": 433.0,
-   "sold_out": false,
-   "out": "2026-12-30",
-   "ret": null,
-   "airline": "Corendon (corendon.com)",
-   "direct": true,
-   "stops": 0,
-   "via": "",
-   "dep_time": "20:45",
-   "arr_time": "11:30",
-   "duration": "",
-   "flight_no": "",
-   "seats_left": null,
-   "availability": "",
-   "pax": 5,
-   "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
-   "source": "Corendon.com"
   },
   {
    "type": "one_way",
@@ -93,8 +93,8 @@
   },
   {
    "type": "one_way",
-   "price": 943,
-   "price_exact": 943.0,
+   "price": 858,
+   "price_exact": 858.0,
    "sold_out": false,
    "out": "2027-01-03",
    "ret": null,
@@ -159,16 +159,16 @@
   "2026-12-28": 350,
   "2026-12-29": 300,
   "2026-12-30": 390,
-  "2026-12-31": 348,
-  "2027-01-01": 920,
+  "2026-12-31": 400,
+  "2027-01-01": 800,
   "2027-01-02": 940,
   "2027-01-03": 860
  },
  "corendon_per_day": {
-  "2026-12-30": 433,
+  "2026-12-30": 323,
   "2027-01-01": 983,
   "2027-01-02": 1138,
-  "2027-01-03": 943
+  "2027-01-03": 858
  },
  "klm_per_day": {},
  "log": [
