@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-16T03:42:20+00:00",
+ "scanned_at": "2026-12-16T04:42:16+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -11,7 +11,7 @@
   "adults": 2,
   "children": 3
  },
- "count": 7,
+ "count": 10,
  "flights": [
   {
    "type": "one_way",
@@ -31,6 +31,22 @@
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
+  },
+  {
+   "type": "one_way",
+   "price": 400,
+   "price_total": 2000,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "TUI fly Netherlands",
+   "direct": true,
+   "stops": 0,
+   "dep_time": "20:35",
+   "arr_time": "11:25",
+   "duration": "9u 50m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
   },
   {
    "type": "one_way",
@@ -90,6 +106,38 @@
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
+  },
+  {
+   "type": "one_way",
+   "price": 640,
+   "price_total": 3200,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "TUI fly Netherlands",
+   "direct": true,
+   "stops": 0,
+   "dep_time": "17:50",
+   "arr_time": "08:40",
+   "duration": "9u 50m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
+  },
+  {
+   "type": "one_way",
+   "price": 670,
+   "price_total": 3350,
+   "pax": 5,
+   "out": "2026-12-31",
+   "ret": null,
+   "airline": "TUI fly Netherlands",
+   "direct": true,
+   "stops": 0,
+   "dep_time": "16:40",
+   "arr_time": "07:30",
+   "duration": "9u 50m",
+   "url": "https://www.google.com/travel/flights?q=One+way+flights+to+AMS+from+CUR+on+2026-12-31+for+2+adults+and+3+children&curr=EUR&hl=en&gl=nl",
+   "source": "Google Flights"
   },
   {
    "type": "one_way",
@@ -172,7 +220,7 @@
  },
  "klm_per_day": {},
  "log": [
-  "2026-12-31 : 0 vluchten",
+  "2026-12-31 : 3 vluchten",
   "TUI 2026-12-31: 3 vluchten",
   "Corendon.com curacao→amsterdam rond 2026-12-31: 4 vlucht(en)",
   "KLM 2026-12-31: 0 vluchten (geen antwoord van KLM)"
