@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-16T01:42:14+00:00",
+ "scanned_at": "2026-12-16T02:44:19+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -142,7 +142,7 @@
   {
    "type": "one_way",
    "price": 689,
-   "price_total": 3444,
+   "price_total": 3447,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -157,8 +157,8 @@
   },
   {
    "type": "one_way",
-   "price": 856,
-   "price_total": 4282,
+   "price": 857,
+   "price_total": 4286,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -215,8 +215,8 @@
   },
   {
    "type": "one_way",
-   "price": 994,
-   "price_total": 4970,
+   "price": 995,
+   "price_total": 4975,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -252,8 +252,8 @@
   },
   {
    "type": "one_way",
-   "price": 1211,
-   "price_total": 6054,
+   "price": 1212,
+   "price_total": 6060,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -268,8 +268,8 @@
   },
   {
    "type": "one_way",
-   "price": 2007,
-   "price_total": 10036,
+   "price": 2009,
+   "price_total": 10045,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -284,8 +284,8 @@
   },
   {
    "type": "one_way",
-   "price": 2009,
-   "price_total": 10044,
+   "price": 2011,
+   "price_total": 10053,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -300,8 +300,8 @@
   },
   {
    "type": "one_way",
-   "price": 2302,
-   "price_total": 11508,
+   "price": 2304,
+   "price_total": 11518,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -316,8 +316,8 @@
   },
   {
    "type": "one_way",
-   "price": 3621,
-   "price_total": 18106,
+   "price": 3624,
+   "price_total": 18122,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -332,8 +332,8 @@
   },
   {
    "type": "one_way",
-   "price": 5294,
-   "price_total": 26468,
+   "price": 5298,
+   "price_total": 26492,
    "pax": 5,
    "out": "2026-12-31",
    "ret": null,
@@ -353,8 +353,8 @@
   "2026-12-30": 339,
   "2026-12-31": 400,
   "2027-01-01": 920,
-  "2027-01-02": 940,
-  "2027-01-03": 860
+  "2027-01-02": 818,
+  "2027-01-03": 748
  },
  "corendon_per_day": {
   "2026-12-30": 433,
