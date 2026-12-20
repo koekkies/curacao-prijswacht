@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-20T08:25:37+00:00",
+ "scanned_at": "2026-12-20T09:22:56+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -48,7 +48,7 @@
    "arr_time": "11:25",
    "duration": "9u 50m",
    "flight_no": "OR372",
-   "seats_left": 10,
+   "seats_left": 9,
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
@@ -56,7 +56,7 @@
   {
    "type": "one_way",
    "price": 406,
-   "price_exact": 405.66999999999996,
+   "price_exact": 405.67,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
@@ -75,7 +75,7 @@
   {
    "type": "one_way",
    "price": 433,
-   "price_exact": 433.3299999999999,
+   "price_exact": 433.33000000000004,
    "out": "2026-12-31",
    "ret": null,
    "airline": "TUI (tui.nl)",
