@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-22T13:22:38+00:00",
+ "scanned_at": "2026-12-22T13:26:40+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -48,7 +48,7 @@
    "arr_time": "07:30",
    "duration": "9u 50m",
    "flight_no": "OR391",
-   "seats_left": 9,
+   "seats_left": 10,
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
@@ -156,10 +156,10 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 304,
+  "2026-12-28": 350,
   "2026-12-29": 350,
   "2026-12-30": 350,
-  "2026-12-31": 350,
+  "2026-12-31": 304,
   "2027-01-01": 920,
   "2027-01-02": 940,
   "2027-01-03": 920
