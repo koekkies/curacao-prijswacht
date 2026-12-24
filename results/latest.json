@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-24T17:13:04+00:00",
+ "scanned_at": "2026-12-24T18:13:18+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -11,7 +11,7 @@
   "adults": 2,
   "children": 3
  },
- "count": 21,
+ "count": 20,
  "flights": [
   {
    "type": "one_way",
@@ -49,25 +49,6 @@
    "duration": "9u 50m",
    "flight_no": "OR368",
    "seats_left": 5,
-   "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
-   "source": "TUI.nl",
-   "pax": null
-  },
-  {
-   "type": "one_way",
-   "price": 369,
-   "price_exact": 368.79,
-   "out": "2026-12-31",
-   "ret": null,
-   "airline": "TUI (tui.nl)",
-   "direct": true,
-   "stops": 0,
-   "via": "Amsterdam",
-   "dep_time": "20:35",
-   "arr_time": "11:25",
-   "duration": "9u 50m",
-   "flight_no": "OR372",
-   "seats_left": 7,
    "url": "https://www.tui.nl/flight/nl/search?flyingFrom%5B%5D=CUR&flyingTo%5B%5D=AMS&depDate=2026-12-31&adults=2&children=3&childAge=3%2C6%2C9&choiceSearch=true&searchType=pricegrid&nearByAirports=true&currency=EUR&isOneWay=true",
    "source": "TUI.nl",
    "pax": null
@@ -368,7 +349,7 @@
    "arr_date": "2027-01-02",
    "duration": "36u 48m",
    "flight_no": "KL833",
-   "seats_left": 8,
+   "seats_left": 6,
    "pax": 5,
    "url": "https://www.klm.nl/search/offers?pax=5:0:0:0:0:0:0:0&cabinClass=ECONOMY&activeConnection=0&connections=CUR:A:20261231%3EAMS:A&bookingFlow=LEISURE",
    "source": "KLM.nl"
@@ -437,10 +418,10 @@
   }
  ],
  "tui_per_day": {
-  "2026-12-28": 350,
+  "2026-12-28": 304,
   "2026-12-29": 350,
-  "2026-12-31": 348,
-  "2027-01-01": 920,
+  "2026-12-31": 350,
+  "2027-01-01": 800,
   "2027-01-02": 1100,
   "2027-01-03": 920
  },
@@ -455,7 +436,7 @@
  },
  "log": [
   "2026-12-31 : 0 vluchten",
-  "TUI 2026-12-31: 2 vluchten",
+  "TUI 2026-12-31: 1 vluchten",
   "Corendon.com curacao→amsterdam rond 2026-12-31: 4 vlucht(en)",
   "KLM 2026-12-31: 15 vluchten"
  ]
