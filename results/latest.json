@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-27T09:25:12+00:00",
+ "scanned_at": "2026-12-27T10:25:11+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -71,7 +71,7 @@
    "duration": "",
    "flight_no": "",
    "seats_left": null,
-   "availability": "laatste stoelen",
+   "availability": "beperkt aantal stoelen",
    "pax": 5,
    "url": "https://www.corendon.com/nl/flights/curacao/amsterdam/20261231?passenger=5&infant=0",
    "source": "Corendon.com"
@@ -101,9 +101,9 @@
  "tui_per_day": {
   "2026-12-28": 350,
   "2026-12-29": 300,
-  "2027-01-01": 920,
+  "2027-01-01": 818,
   "2027-01-02": 940,
-  "2027-01-03": 840
+  "2027-01-03": 800
  },
  "corendon_per_day": {
   "2026-12-30": 348,
