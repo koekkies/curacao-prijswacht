@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-28T07:53:41+00:00",
+ "scanned_at": "2026-12-28T08:53:42+00:00",
  "request": {
   "type": "one_way",
   "origin": "CUR",
@@ -70,7 +70,7 @@
    "arr_date": "2027-01-01",
    "duration": "20u 30m",
    "flight_no": "KL805",
-   "seats_left": 6,
+   "seats_left": 5,
    "pax": 5,
    "url": "https://www.klm.nl/search/offers?pax=5:0:0:0:0:0:0:0&cabinClass=ECONOMY&activeConnection=0&connections=CUR:A:20261231%3EAMS:A&bookingFlow=LEISURE",
    "source": "KLM.nl"
@@ -400,7 +400,7 @@
  ],
  "tui_per_day": {
   "2026-12-28": 350,
-  "2027-01-01": 800,
+  "2027-01-01": 920,
   "2027-01-02": 940,
   "2027-01-03": 840
  },
